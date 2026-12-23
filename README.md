@@ -1,6 +1,8 @@
 # RachKart — E-commerce Fullstack Application
 
-RachKart is a modern e-commerce starter built with React, Vite, Tailwind CSS on the frontend and Express + Prisma on the backend. This repository is prepared for local development and ready to be pushed to a new GitHub repository.
+RachKart is a modern e-commerce starter built with React, Vite, Tailwind CSS on the frontend and Express + Prisma on the backend.
+
+**Live demo:** [rach-kart.vercel.app](https://rach-kart.vercel.app)
 
 ## Project Structure
 
@@ -66,31 +68,12 @@ For the frontend, set the API base URL in `frontend/src/config/env.js` or `front
 VITE_API_BASE_URL=http://localhost:5001
 ```
 
-## Preparing to push to a new GitHub repo
-
-1. Remove any existing origin and add your new repository URL:
-
-```bash
-git remote remove origin
-git remote add origin git@github.com:YOUR_USERNAME/YOUR_NEW_REPO.git
-```
-
-2. Commit any changes and push:
-
-```bash
-git add .
-git commit -m "Rebrand project to RachKart — prepare for public repo"
-git push -u origin main
-```
-
-3. If you prefer HTTPS replace the `git@github.com:...` URL with the HTTPS URL.
-
 ## Next steps (suggested)
 
 - Wire the frontend product mock data to a Prisma-backed products table
 - Add cart persistence and a checkout flow (Stripe/PayPal)
 - Create product detail and category pages
 
----
+## License
 
-Happy building — if you want, I can also create a `LICENSE`, tweak `package.json` metadata, or set up a GitHub Actions workflow.
+MIT, see [LICENSE](LICENSE).
