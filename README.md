@@ -59,7 +59,7 @@ Copy `backend/.env.example` to `backend/.env` and update values. Example values:
 DATABASE_URL="file:./dev.db"
 PORT=5001
 NODE_ENV=development
-JWT_SECRET=supersecret
+JWT_SECRET=replace-with-a-long-random-string
 ```
 
 For the frontend, set the API base URL in `frontend/src/config/env.js` or `frontend/.env`:
@@ -68,7 +68,7 @@ For the frontend, set the API base URL in `frontend/src/config/env.js` or `front
 VITE_API_BASE_URL=http://localhost:5001
 ```
 
-## Next steps (suggested)
+## Roadmap
 
 - Wire the frontend product mock data to a Prisma-backed products table
 - Add cart persistence and a checkout flow (Stripe/PayPal)
